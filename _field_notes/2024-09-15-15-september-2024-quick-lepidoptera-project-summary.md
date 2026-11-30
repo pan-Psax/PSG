@@ -1,22 +1,31 @@
 ---
 layout: post
 title: "15. September 2024 - Quick Lepidoptera project summary"
-date: 2024-09-15 06:35:00 +0200
+date: 2024-09-15
 categories: [field-notes]
+tags: [agriphila-inquinatella, idaea-dimidiata, peribatodes-rhomboidaria, synaphe-punctalis, timandra-comae]
+image: /assets/images/17324_inquinatella_Agriphila_m2A-removebg-preview-1.png
+summary: "2024 Lepidoptera observations summary in Central Bohemia. Discover moths and butterflies!"
 ---
 
 Astronomical autumn doesn't start for another week, but due to the weather we can take a brief look back at summer now (20. June to 15. September).
 
+[![](https://psax.mosl.cz/wp-content/uploads/2024/09/17324_inquinatella_Agriphila_m2A-removebg-preview-1.png)](https://psax.mosl.cz/wp-content/uploads/2024/09/17324_inquinatella_Agriphila_m2A-removebg-preview-1.png)
+
 The clear winner is the species ***Agriphila inquinatella*** **(Denis & Schiffermüller, 1775)**, which has been flying throughout the whole summer, winning both the persistence award and the most frequent visitors award.
+
+![](https://psax.mosl.cz/wp-content/uploads/2024/09/image-1-1024x586.png)
+
+Number of observations per family, summer 2024
 
 Most observed families:
 
-1. Geometridae (67)
-2. Crambidae (32)
-3. Erebidae (24)
-4. Noctuidae (24)
-5. Pyralidae (12)
-6. Nymphalidae (11)
+1. [[Geometridae]] (67)
+2. [[Crambidae]] (32)
+3. [[Erebidae]] (24)
+4. [[Noctuidae]] (24)
+5. [[Pyralidae]] (12)
+6. [[Nymphalidae]] (11)
 
 Observed species:
 
@@ -36,6 +45,7 @@ Observed species:
 * Bryotropha terrella
 * Calamotropha paludella
 * Camptogramma bilineata
+* Catarhoe cuculata
 * Catarhoe cuculata
 * Catocala elocata
 * Catoptria falsella
@@ -76,6 +86,7 @@ Observed species:
 * Hypsopygia costalis
 * Chiasmia clathrata
 * Chrysoteuchia culmella
+* Idaea aversata
 * Idaea aversata
 * Idaea deversaria
 * Idaea dimidiata
@@ -134,3 +145,23 @@ Observed species:
 * Xestia xanthographa
 * Yponomeuta
 * Zygaena loti
+
+[![](https://psax.mosl.cz/wp-content/uploads/2024/09/Agriphila-inquinatella-jpeg.webp)](https://psax.mosl.cz/wp-content/uploads/2024/09/Agriphila-inquinatella-jpeg.webp)
+
+*[[Agriphila inquinatella]]* (Crambidae)
+
+[![](https://psax.mosl.cz/wp-content/uploads/2024/09/Peribatodes-rhomboidaria-1024x768.webp)](https://psax.mosl.cz/wp-content/uploads/2024/09/Peribatodes-rhomboidaria-jpeg.webp)
+
+*[[Peribatodes rhomboidaria]]* (Geometridae)
+
+[![](https://psax.mosl.cz/wp-content/uploads/2024/09/Synaphe-punctalis-jpeg.webp)](https://psax.mosl.cz/wp-content/uploads/2024/09/Synaphe-punctalis-jpeg.webp)
+
+*[[Synaphe punctalis]]* (Pyralidae)
+
+[![](https://psax.mosl.cz/wp-content/uploads/2024/09/Timandra-comae-jpeg.webp)](https://psax.mosl.cz/wp-content/uploads/2024/09/Timandra-comae-jpeg.webp)
+
+*[[Timandra comae]]* (Geometridae)
+
+[![](https://psax.mosl.cz/wp-content/uploads/2024/09/Idaea-dimidiata-jpeg.webp)](https://psax.mosl.cz/wp-content/uploads/2024/09/Idaea-dimidiata-jpeg.webp)
+
+*[[Idaea dimidiata]]* (Geometridae)
