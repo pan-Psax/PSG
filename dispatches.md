@@ -16,7 +16,10 @@ These articles were originally written for the *Atropos Blog* – the official o
   style="display: block; max-width: 100%; width: 400px; height: auto; margin: 0 auto 1.5rem; border-radius: 8px;"
 />
 
+---
+
 Here is my article for Skeptical Inquirer: [How to Be a Skeptic in Russia](https://skepticalinquirer.org/2022/06/how-to-be-a-skeptic-in-russia/)
+
 ---
 
 <ul class="post-list" style="list-style-type: none; padding-left: 0;">
