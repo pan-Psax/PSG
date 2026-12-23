@@ -8,8 +8,6 @@ I live in a village near a forest in Central Bohemia. I walk, watch, and record 
 
 You'll find: butterfly & moth observations (Lepidoptera mapping), seasonal plant records, weather & Moon phase notes, random bird encounters, and simple joy. The world outside is amazing. Let's not miss it.
 
----
-
 
 <img
   src="{{ '/assets/images/PSX_sits.png' | relative_url }}"
