@@ -4,13 +4,12 @@ title: About
 permalink: /about/
 ---
 
-I’m Pavel Šmejkal, known online as Psax. I’m a Czech science advocate, amateur naturalist, Atropos Skeptics Society chair, and proud member of Guerrilla Skepticism on Wikipedia and Czech Skeptics Club Sisyfos.  
-I fight misinformation with facts, wit, and the occasional moth.
+I’m Pavel Šmejkal, known online as Psax. I’m a Czech science advocate, amateur naturalist, Atropos Skeptics Society chair, member of Guerrilla Skepticism on Wikipedia and Czech Skeptics Club Sisyfos, humanist.  
 
 ---
 
 > **“Hello and welcome my gentle and of course very modern Apes!”**  
-> — A nod to my inspiration, science communicator Erica, also known as [Gutsick Gibbon](https://www.youtube.com/@GutsickGibbon). The "ape" and "troop" theme of this site is a tribute to her sharp, humorous approach to skepticism.
+> — A nod to my inspiration, science communicator Erica, also known as [Gutsick Gibbon](https://www.youtube.com/@GutsickGibbon). The "ape" and "troop" theme of this site is a tribute to her sharp, humorous approach to science and skepticism.
 
 ---
 
