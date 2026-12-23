@@ -7,8 +7,8 @@ baseurl: "/PSG"
 url: "https://pan-psax.github.io"
 
 header_pages:
-  - dispatches.md
   - field-notes.md
+  - dispatches.md
   - about.md
 
 # Definice vlastních oddělených sekcí
@@ -23,11 +23,11 @@ collections:
 defaults:
   - scope:
       path: ""
-      type: "dispatches"
+      type: "field_notes"
     values:
       layout: "post"
   - scope:
       path: ""
-      type: "field_notes"
+      type: "dispatches"
     values:
       layout: "post"
