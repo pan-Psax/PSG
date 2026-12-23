@@ -24,7 +24,7 @@ And I make a living doing TV post-production support.
 
 ### Fun Facts
 * I once drew a gorilla gentleman, and now it’s my logo.
-* Still no money from Big Pharma or Soros. Rude.
+* Still no money from Big Pharma or Soros or... Them. Rude.
 
 ---
 
