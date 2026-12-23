@@ -10,6 +10,15 @@ You'll find: butterfly & moth observations (Lepidoptera mapping), seasonal plant
 
 ---
 
+
+<img
+  src="{{ '/assets/images/PSX_sits.png' | relative_url }}"
+  alt="Psax"
+  style="display: block; max-width: 100%; width: 400px; height: auto; margin: 0 auto 1.5rem; border-radius: 8px;"
+/>
+
+---
+
 <ul class="post-list" style="list-style-type: none; padding-left: 0;">
 {% assign sorted_notes = site.field_notes | sort: "date" | reverse %}
 {% for post in sorted_notes %}
