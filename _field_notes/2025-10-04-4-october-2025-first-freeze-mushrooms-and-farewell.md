@@ -4,9 +4,14 @@ title: "4 October 2025 – First freeze, mushrooms, and farewell"
 date: 2025-10-04
 categories: [field-notes]
 tags: [colchicum-autumnale, cyanistes-caeruleus, dianthus-deltoides, parus-major, passer-domesticus, passer-montanus, prunus-spinosa, rosa-canina, potentilla-reptans, juglans-regia, dendrocopos-major]
-image: /assets/images/fn_indian.png
 summary: "Morning frost marks autumn's arrival with abundant mushrooms, colourful berries, and returning birds. A personal reflection on nature's cycles and saying goodbye to a beloved companion of 20 years."
 ---
+
+<img
+  src="{{ '/assets/images/PSX_sits.png' | relative_url }}"
+  alt="Psax"
+  style="display: block; max-width: 100%; width: 400px; height: auto; margin: 0 auto 1.5rem; border-radius: 8px;"
+/>
 
 This morning brought the first frost—0 °C. Autumn has arrived in full, and the air carries that unmistakable scent of the season. The forest floor is abundant with mushrooms: Macrolepiota, Suillus, Russula, and many others scattered across the leaf litter.
 
