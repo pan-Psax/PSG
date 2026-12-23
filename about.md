@@ -7,11 +7,13 @@ permalink: /about/
 I’m Pavel Šmejkal, known online as **Psax**. I’m a Czech science advocate, amateur naturalist, Atropos Skeptics Society chair, member of Guerrilla Skepticism on Wikipedia and Czech Skeptics Club Sisyfos, humanist.  
 
 ---
+
 <img
   src="{{ '/assets/images/PSX_banana.png' | relative_url }}"
   alt="Psax"
   style="display: block; max-width: 100%; width: 400px; height: auto; margin: 0 auto 1.5rem; border-radius: 8px;"
 />
+
 ---
 
 > **“Hello and welcome my gentle and of course very modern Apes!”**  
