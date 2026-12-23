@@ -8,8 +8,6 @@ Are you looking for skeptical takes on Czech religious power grabs, political ab
 
 These articles were originally written for the *Atropos Blog* – the official outlet of a small but stubborn skeptical society. Science, reason, and a dash of sarcasm.
 
----
-
 <img
   src="{{ '/assets/images/PSX_SI_rem.png' | relative_url }}"
   alt="Psax"
