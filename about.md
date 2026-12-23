@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-I’m Pavel Šmejkal, known online as Psax. I’m a Czech science advocate, amateur naturalist, Atropos Skeptics Society chair, member of Guerrilla Skepticism on Wikipedia and Czech Skeptics Club Sisyfos, humanist.  
+I’m Pavel Šmejkal, known online as **Psax**. I’m a Czech science advocate, amateur naturalist, Atropos Skeptics Society chair, member of Guerrilla Skepticism on Wikipedia and Czech Skeptics Club Sisyfos, humanist.  
 
 ---
 <img
