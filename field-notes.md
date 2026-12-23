@@ -10,7 +10,7 @@ You'll find: butterfly & moth observations (Lepidoptera mapping), seasonal plant
 
 
 <img
-  src="{{ '/assets/images/PSX_sits.png' | relative_url }}"
+  src="{{ '/assets/images/PSX_fn_sits.png' | relative_url }}"
   alt="Psax"
   style="display: block; max-width: 100%; width: 400px; height: auto; margin: 0 auto 1.5rem; border-radius: 8px;"
 />
