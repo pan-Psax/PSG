@@ -8,7 +8,7 @@ summary: "Morning frost marks autumn's arrival with abundant mushrooms, colourfu
 ---
 
 <img
-  src="{{ '/assets/images/PSX_sits.png' | relative_url }}"
+  src="{{ '/assets/images/fn_indian.png' | relative_url }}"
   alt="Psax"
   style="display: block; max-width: 100%; width: 400px; height: auto; margin: 0 auto 1.5rem; border-radius: 8px;"
 />
