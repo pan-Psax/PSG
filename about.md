@@ -32,4 +32,6 @@ And I make a living doing TV post-production support.
 ### Contact & Links
 * **Email:** [panpsax@gmail.com](mailto:panpsax@gmail.com)
 * **iNaturalist:** [pan_psax](https://www.inaturalist.org/people/pan_psax)
+* **ORCID:** [pan_psax](https://orcid.org/0009-0004-7002-0485)
+* **Bluesky:** [@panpsax.bsky.social](https://bsky.app/profile/panpsax.bsky.social)
 * **YouTube:** [@pan_Psax](https://www.youtube.com/@pan_Psax)
